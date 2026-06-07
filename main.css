@@ -1,0 +1,77 @@
+*{
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+body{
+    background-color: hsl(0, 0%, 8%);
+    /* position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% , -50%); */
+    margin: 100px auto;
+    width: 350px;
+}
+.container{
+    background-color: hsl(0, 0%, 12%);
+    padding: 35px;
+    text-align: center;
+    border-radius: 10px;
+}
+.container> div img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.container > div .p1{
+    color: white;
+    margin-bottom: -5px;
+    font-size: 25px;
+    font-weight: 500;
+}
+.container > div .p2{
+    color: hsl(75, 94%, 57%);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+.container > div .p3{
+    color: rgb(231, 229, 229);
+    font-size: 14px;
+    font-weight: 500;
+}
+.container .links a{
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: hsl(0, 0%, 20%);
+    font-size: 14px;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition-duration: 0.5s;
+    transition-property: all;
+}
+.container .links a:hover{
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 8%);
+}
+@media (min-width:320px) and (max-width:375px) {
+    .container{
+        width: 300px;
+        margin: auto;
+    }
+    .container > div .p1{
+        font-size: 25px;
+        font-weight: 500;
+    }
+    .container > div .p2{
+        font-size: 15px;
+        font-weight: 500;
+    }
+    .container > div .p3{
+        font-size: 12px;
+        font-weight: 500;
+    }
+}
